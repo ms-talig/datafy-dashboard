@@ -1,0 +1,18 @@
+.chip {
+  display: inline-block;
+  max-width: 100%;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-badge);
+  font-size: var(--font-size-caption);
+  overflow-wrap: anywhere;
+}
+
+.neutral {
+  background: var(--color-chip-neutral-bg);
+  color: var(--color-chip-neutral-text);
+}
+
+.accent {
+  background: var(--color-chip-accent-bg);
+  color: var(--color-chip-accent-text);
+}

@@ -1,0 +1,2695 @@
+[
+  {
+    "id": "vol-0a1b2c3d4e5f60718",
+    "name": "orders-db-data",
+    "region": "us-east-1",
+    "eligibility": "Supported",
+    "autoscaleStatus": "No AutoScaler",
+    "instanceId": "i-0b7e1c9a2d4f58601",
+    "cluster": "prod-eks",
+    "nodeGroup": "prod-ng-general",
+    "volumeType": "gp3",
+    "currentSizeGiB": 1000,
+    "originalSizeGiB": 1000,
+    "usedGiB": 120,
+    "utilizationPct": 12,
+    "iops": 3000,
+    "throughputMiBps": 125,
+    "lastAttached": "2026-02-11T10:05:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "orders-db-data"
+      },
+      {
+        "key": "CSIVolumeName",
+        "value": "pvc-305e5d66-3e2d-4ff7-9ddb-18e32a1ac2ad"
+      },
+      {
+        "key": "Team",
+        "value": "payments"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Low utilization",
+        "detail": "12% of 1,000 GiB is used"
+      },
+      {
+        "title": "No AutoScale rule",
+        "detail": "No rule matches this volume yet"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 10,
+        "usedGiB": 100.0
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 12,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 12,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 12,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 12,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 10,
+        "usedGiB": 100.0
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 10,
+        "usedGiB": 100.0
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 9,
+        "usedGiB": 90.0
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 8,
+        "usedGiB": 80.0
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 8,
+        "usedGiB": 80.0
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 8,
+        "usedGiB": 80.0
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 8,
+        "usedGiB": 80.0
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 9,
+        "usedGiB": 90.0
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 10,
+        "usedGiB": 100.0
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 10,
+        "usedGiB": 100.0
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 11,
+        "usedGiB": 110.0
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 12,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 13,
+        "usedGiB": 130.0
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 14,
+        "usedGiB": 140.0
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 14,
+        "usedGiB": 140.0
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 12,
+        "usedGiB": 120.0
+      }
+    ]
+  },
+  {
+    "id": "vol-03f9d2a6c81b47e05",
+    "name": "ml-training-cache",
+    "region": "us-west-2",
+    "eligibility": "Supported",
+    "autoscaleStatus": "No AutoScaler",
+    "instanceId": "i-04f0801f50ba12d12",
+    "cluster": "ml-eks",
+    "nodeGroup": "ml-ng-gpu",
+    "volumeType": "gp3",
+    "currentSizeGiB": 4096,
+    "originalSizeGiB": 4096,
+    "usedGiB": 737,
+    "utilizationPct": 18,
+    "iops": 16000,
+    "throughputMiBps": 1000,
+    "lastAttached": "2026-02-11T07:30:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "ml-training-cache"
+      },
+      {
+        "key": "Team",
+        "value": "ml-platform"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Large volume",
+        "detail": "4,096 GiB with 18% utilization"
+      },
+      {
+        "title": "Stable usage",
+        "detail": "Utilization has stayed under 25% for 30 days"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 16,
+        "usedGiB": 655.4
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 16,
+        "usedGiB": 655.4
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 15,
+        "usedGiB": 614.4
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 14,
+        "usedGiB": 573.4
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 14,
+        "usedGiB": 573.4
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 14,
+        "usedGiB": 573.4
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 14,
+        "usedGiB": 573.4
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 14,
+        "usedGiB": 573.4
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 15,
+        "usedGiB": 614.4
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 16,
+        "usedGiB": 655.4
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 778.2
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 696.3
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 737.3
+      }
+    ]
+  },
+  {
+    "id": "vol-0c47e8b15a2d9f630",
+    "name": null,
+    "region": "eu-west-1",
+    "eligibility": "Supported",
+    "autoscaleStatus": "No AutoScaler",
+    "instanceId": "i-016028f8aba60b878",
+    "cluster": "prod-eks-eu",
+    "nodeGroup": "eu-ng-general",
+    "volumeType": "gp3",
+    "currentSizeGiB": 200,
+    "originalSizeGiB": 200,
+    "usedGiB": null,
+    "utilizationPct": null,
+    "iops": 3000,
+    "throughputMiBps": 125,
+    "lastAttached": null,
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "CSIVolumeName",
+        "value": "pvc-b87eea29-dbe6-4faf-93d1-30ef9a053fe2"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Utilization not reported",
+        "detail": "No utilization samples have been collected yet"
+      },
+      {
+        "title": "No Name tag",
+        "detail": "The volume has no Name tag"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": []
+  },
+  {
+    "id": "vol-07d5a3e90b6c1f482",
+    "name": "staging-redis",
+    "region": "eu-central-1",
+    "eligibility": "Supported",
+    "autoscaleStatus": "No AutoScaler",
+    "instanceId": "i-09b9f7497d2d41cd7",
+    "cluster": "stg-eks",
+    "nodeGroup": "stg-ng-cache",
+    "volumeType": "gp3",
+    "currentSizeGiB": 400,
+    "originalSizeGiB": 400,
+    "usedGiB": 120,
+    "utilizationPct": 30,
+    "iops": 3000,
+    "throughputMiBps": 125,
+    "lastAttached": "2026-02-11T08:00:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "staging-redis"
+      },
+      {
+        "key": "Env",
+        "value": "staging"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Moderate utilization",
+        "detail": "30% of 400 GiB is used"
+      },
+      {
+        "title": "Non-production",
+        "detail": "Tagged Env: staging"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 26,
+        "usedGiB": 104.0
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 26,
+        "usedGiB": 104.0
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 26,
+        "usedGiB": 104.0
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 26,
+        "usedGiB": 104.0
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 26,
+        "usedGiB": 104.0
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 26,
+        "usedGiB": 104.0
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 29,
+        "usedGiB": 116.0
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 124.0
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 124.0
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 124.0
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 124.0
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 124.0
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 124.0
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 124.0
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 29,
+        "usedGiB": 116.0
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 29,
+        "usedGiB": 116.0
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 27,
+        "usedGiB": 108.0
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 28,
+        "usedGiB": 112.0
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 29,
+        "usedGiB": 116.0
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 30,
+        "usedGiB": 120.0
+      }
+    ]
+  },
+  {
+    "id": "vol-0e2b8c47f1a63d950",
+    "name": "logs-archive",
+    "region": "us-west-2",
+    "eligibility": "Pending Setup",
+    "autoscaleStatus": "No AutoScaler",
+    "instanceId": "i-02a1389083b18aaf7",
+    "cluster": null,
+    "nodeGroup": null,
+    "volumeType": "gp3",
+    "currentSizeGiB": 3000,
+    "originalSizeGiB": 3000,
+    "usedGiB": 660,
+    "utilizationPct": 22,
+    "iops": 3000,
+    "throughputMiBps": 125,
+    "lastAttached": "2026-02-09T18:00:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "logs-archive"
+      },
+      {
+        "key": "Team",
+        "value": "observability"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Agent not installed",
+        "detail": "The Datafy agent is not running on the attached instance"
+      },
+      {
+        "title": "Low utilization",
+        "detail": "22% of 3,000 GiB is used"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 20,
+        "usedGiB": 600.0
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 570.0
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 570.0
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 540.0
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 540.0
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 540.0
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 17,
+        "usedGiB": 510.0
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 540.0
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 540.0
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 570.0
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 20,
+        "usedGiB": 600.0
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 21,
+        "usedGiB": 630.0
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 21,
+        "usedGiB": 630.0
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 21,
+        "usedGiB": 630.0
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 20,
+        "usedGiB": 600.0
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 570.0
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 570.0
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 540.0
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 18,
+        "usedGiB": 540.0
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 570.0
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 19,
+        "usedGiB": 570.0
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 20,
+        "usedGiB": 600.0
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 21,
+        "usedGiB": 630.0
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 24,
+        "usedGiB": 720.0
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 23,
+        "usedGiB": 690.0
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 22,
+        "usedGiB": 660.0
+      }
+    ]
+  },
+  {
+    "id": "vol-05a9c1d7e3b48f260",
+    "name": "Finance Reconciliation Batch Staging Volume with Extended Retention and Multi-Region Replication Window",
+    "region": "us-east-1",
+    "eligibility": "Pending Setup",
+    "autoscaleStatus": "No AutoScaler",
+    "instanceId": "i-0c9257d051b096063",
+    "cluster": "fin-eks",
+    "nodeGroup": "fin-ng-batch",
+    "volumeType": "io2",
+    "currentSizeGiB": 800,
+    "originalSizeGiB": 800,
+    "usedGiB": 328,
+    "utilizationPct": 41,
+    "iops": 6400,
+    "throughputMiBps": 500,
+    "lastAttached": "2026-02-11T09:20:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "Finance Reconciliation Batch Staging Volume with Extended Retention and Multi-Region Replication Window"
+      },
+      {
+        "key": "Team",
+        "value": "finance-platform"
+      },
+      {
+        "key": "Env",
+        "value": "production"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Setup incomplete",
+        "detail": "IAM permissions for this account are still pending"
+      },
+      {
+        "title": "Provisioned IOPS",
+        "detail": "6,400 IOPS provisioned, well above peak usage"
+      }
+    ],
+    "reviewed": true,
+    "reviewNote": "Confirmed with the finance platform team; they will finish the IAM setup after quarter close.",
+    "reviewedBy": "Automation",
+    "reviewedAt": "2026-02-11T11:20:00Z",
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 37,
+        "usedGiB": 296.0
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 288.0
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 288.0
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 37,
+        "usedGiB": 296.0
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 37,
+        "usedGiB": 296.0
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 38,
+        "usedGiB": 304.0
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 39,
+        "usedGiB": 312.0
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 39,
+        "usedGiB": 312.0
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 38,
+        "usedGiB": 304.0
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 38,
+        "usedGiB": 304.0
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 37,
+        "usedGiB": 296.0
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 37,
+        "usedGiB": 296.0
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 37,
+        "usedGiB": 296.0
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 38,
+        "usedGiB": 304.0
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 39,
+        "usedGiB": 312.0
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 40,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 42,
+        "usedGiB": 336.0
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 41,
+        "usedGiB": 328.0
+      }
+    ]
+  },
+  {
+    "id": "vol-09c3f6a2d8e105b74",
+    "name": "build-cache-eu",
+    "region": "eu-west-1",
+    "eligibility": "Pending Setup",
+    "autoscaleStatus": "No AutoScaler",
+    "instanceId": "i-03dfa633d75d78c02",
+    "cluster": "build-eks",
+    "nodeGroup": "build-ng-ci",
+    "volumeType": "gp3",
+    "currentSizeGiB": 600,
+    "originalSizeGiB": 600,
+    "usedGiB": 210,
+    "utilizationPct": 35,
+    "iops": 5000,
+    "throughputMiBps": 400,
+    "lastAttached": "2026-02-11T06:55:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "build-cache-eu"
+      },
+      {
+        "key": "Team",
+        "value": "dev-infra"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Throughput above need",
+        "detail": "400 MiB/s provisioned, peak usage is far lower"
+      },
+      {
+        "title": "Setup incomplete",
+        "detail": "Cluster is connected but not yet verified"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 32,
+        "usedGiB": 192.0
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 33,
+        "usedGiB": 198.0
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 35,
+        "usedGiB": 210.0
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 35,
+        "usedGiB": 210.0
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 35,
+        "usedGiB": 210.0
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 35,
+        "usedGiB": 210.0
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 33,
+        "usedGiB": 198.0
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 33,
+        "usedGiB": 198.0
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 32,
+        "usedGiB": 192.0
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 32,
+        "usedGiB": 192.0
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 186.0
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 186.0
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 31,
+        "usedGiB": 186.0
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 32,
+        "usedGiB": 192.0
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 32,
+        "usedGiB": 192.0
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 33,
+        "usedGiB": 198.0
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 34,
+        "usedGiB": 204.0
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 35,
+        "usedGiB": 210.0
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 36,
+        "usedGiB": 216.0
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 37,
+        "usedGiB": 222.0
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 35,
+        "usedGiB": 210.0
+      }
+    ]
+  },
+  {
+    "id": "vol-0b6e4d1a7c9f32850",
+    "name": "legacy-app-root",
+    "region": "eu-central-1",
+    "eligibility": "Unsupported",
+    "autoscaleStatus": "Boot Volume",
+    "instanceId": "i-096ecefe6b74be062",
+    "cluster": null,
+    "nodeGroup": null,
+    "volumeType": "gp2",
+    "currentSizeGiB": 500,
+    "originalSizeGiB": 500,
+    "usedGiB": 320,
+    "utilizationPct": 64,
+    "iops": 1500,
+    "throughputMiBps": 250,
+    "lastAttached": "2026-02-10T22:41:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "legacy-app-root"
+      },
+      {
+        "key": "Team",
+        "value": "legacy"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Boot volume",
+        "detail": "Root volumes cannot be autoscaled"
+      },
+      {
+        "title": "Older volume type",
+        "detail": "gp2 volume; gp3 would be cheaper"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 62,
+        "usedGiB": 310.0
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 62,
+        "usedGiB": 310.0
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 61,
+        "usedGiB": 305.0
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 61,
+        "usedGiB": 305.0
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 60,
+        "usedGiB": 300.0
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 60,
+        "usedGiB": 300.0
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 60,
+        "usedGiB": 300.0
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 60,
+        "usedGiB": 300.0
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 61,
+        "usedGiB": 305.0
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 62,
+        "usedGiB": 310.0
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 63,
+        "usedGiB": 315.0
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 65,
+        "usedGiB": 325.0
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 64,
+        "usedGiB": 320.0
+      }
+    ]
+  },
+  {
+    "id": "vol-02d8f5b3a1e7c6940",
+    "name": null,
+    "region": "ap-southeast-2",
+    "eligibility": "Unsupported",
+    "autoscaleStatus": "Unsupported Volume Size",
+    "instanceId": "i-06db6c20e2d97c3d2",
+    "cluster": null,
+    "nodeGroup": null,
+    "volumeType": "gp3",
+    "currentSizeGiB": 2,
+    "originalSizeGiB": 2,
+    "usedGiB": 1,
+    "utilizationPct": 55,
+    "iops": 3000,
+    "throughputMiBps": 125,
+    "lastAttached": "2026-01-28T12:00:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Environment",
+        "value": "audit"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Volume too small",
+        "detail": "Volumes under 10 GiB are not supported"
+      },
+      {
+        "title": "No Name tag",
+        "detail": "The volume has no Name tag"
+      }
+    ],
+    "reviewed": true,
+    "reviewNote": "Retained for an audit; revisit next quarter.",
+    "reviewedBy": "Automation",
+    "reviewedAt": "2026-02-10T09:45:00Z",
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 53,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 53,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 53,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 53,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 52,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 52,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 51,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 51,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 51,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 51,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 52,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 52,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 53,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 56,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 54,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 53,
+        "usedGiB": 1.1
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 52,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 52,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 52,
+        "usedGiB": 1.0
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 55,
+        "usedGiB": 1.1
+      }
+    ]
+  },
+  {
+    "id": "vol-0f1c7a9e5d3b28640",
+    "name": "dev-sandbox-02",
+    "region": "us-east-1",
+    "eligibility": "Unsupported",
+    "autoscaleStatus": "Unattached",
+    "instanceId": null,
+    "cluster": null,
+    "nodeGroup": null,
+    "volumeType": "gp3",
+    "currentSizeGiB": 1,
+    "originalSizeGiB": 1,
+    "usedGiB": null,
+    "utilizationPct": null,
+    "iops": 3000,
+    "throughputMiBps": 125,
+    "lastAttached": "2025-12-18T15:30:00Z",
+    "state": "available",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "dev-sandbox-02"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Unattached",
+        "detail": "Not attached to any instance"
+      },
+      {
+        "title": "Very small",
+        "detail": "1 GiB"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": []
+  },
+  {
+    "id": "vol-08e4b2d6f0a9c1735",
+    "name": "analytics-scratch-01",
+    "region": "us-east-1",
+    "eligibility": "Unsupported",
+    "autoscaleStatus": "Instance Stopped",
+    "instanceId": "i-0adfe2041c5c096b4",
+    "cluster": null,
+    "nodeGroup": null,
+    "volumeType": "io2",
+    "currentSizeGiB": 2048,
+    "originalSizeGiB": 2048,
+    "usedGiB": null,
+    "utilizationPct": null,
+    "iops": 16000,
+    "throughputMiBps": 1000,
+    "lastAttached": "2025-11-10T08:12:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "analytics-scratch-01"
+      },
+      {
+        "key": "Team",
+        "value": "data"
+      },
+      {
+        "key": "Owner",
+        "value": "dana"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Instance stopped",
+        "detail": "The attached instance has been stopped for 94 days"
+      },
+      {
+        "title": "Provisioned IOPS",
+        "detail": "16,000 IOPS still provisioned"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": []
+  },
+  {
+    "id": "vol-04b7d9c3e1f5a8260",
+    "name": "jenkins-agent-root",
+    "region": "us-west-2",
+    "eligibility": "Unsupported",
+    "autoscaleStatus": "Boot Volume",
+    "instanceId": "i-05d58086c56d9c834",
+    "cluster": null,
+    "nodeGroup": null,
+    "volumeType": "gp2",
+    "currentSizeGiB": 30,
+    "originalSizeGiB": 30,
+    "usedGiB": 14,
+    "utilizationPct": 48,
+    "iops": 100,
+    "throughputMiBps": 125,
+    "lastAttached": "2026-02-11T10:10:00Z",
+    "state": "in-use",
+    "tags": [
+      {
+        "key": "Name",
+        "value": "jenkins-agent-root"
+      }
+    ],
+    "eligibilityNotes": [
+      {
+        "title": "Boot volume",
+        "detail": "Root volumes cannot be autoscaled"
+      },
+      {
+        "title": "Short-lived",
+        "detail": "Instance is replaced weekly"
+      }
+    ],
+    "reviewed": false,
+    "reviewNote": null,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "utilizationHistory": [
+      {
+        "at": "2026-02-10T12:30:00Z",
+        "utilizationPct": 44,
+        "usedGiB": 13.2
+      },
+      {
+        "at": "2026-02-10T13:00:00Z",
+        "utilizationPct": 44,
+        "usedGiB": 13.2
+      },
+      {
+        "at": "2026-02-10T13:30:00Z",
+        "utilizationPct": 43,
+        "usedGiB": 12.9
+      },
+      {
+        "at": "2026-02-10T14:00:00Z",
+        "utilizationPct": 43,
+        "usedGiB": 12.9
+      },
+      {
+        "at": "2026-02-10T14:30:00Z",
+        "utilizationPct": 44,
+        "usedGiB": 13.2
+      },
+      {
+        "at": "2026-02-10T15:00:00Z",
+        "utilizationPct": 44,
+        "usedGiB": 13.2
+      },
+      {
+        "at": "2026-02-10T15:30:00Z",
+        "utilizationPct": 45,
+        "usedGiB": 13.5
+      },
+      {
+        "at": "2026-02-10T16:00:00Z",
+        "utilizationPct": 46,
+        "usedGiB": 13.8
+      },
+      {
+        "at": "2026-02-10T16:30:00Z",
+        "utilizationPct": 47,
+        "usedGiB": 14.1
+      },
+      {
+        "at": "2026-02-10T17:00:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-10T17:30:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-10T18:00:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-10T18:30:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-10T19:00:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-10T19:30:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-10T20:00:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-10T20:30:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-10T21:00:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-10T21:30:00Z",
+        "utilizationPct": 47,
+        "usedGiB": 14.1
+      },
+      {
+        "at": "2026-02-10T22:00:00Z",
+        "utilizationPct": 47,
+        "usedGiB": 14.1
+      },
+      {
+        "at": "2026-02-10T22:30:00Z",
+        "utilizationPct": 47,
+        "usedGiB": 14.1
+      },
+      {
+        "at": "2026-02-10T23:00:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-10T23:30:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-11T00:00:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-11T00:30:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-11T01:00:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-11T01:30:00Z",
+        "utilizationPct": 47,
+        "usedGiB": 14.1
+      },
+      {
+        "at": "2026-02-11T02:00:00Z",
+        "utilizationPct": 47,
+        "usedGiB": 14.1
+      },
+      {
+        "at": "2026-02-11T02:30:00Z",
+        "utilizationPct": 46,
+        "usedGiB": 13.8
+      },
+      {
+        "at": "2026-02-11T03:00:00Z",
+        "utilizationPct": 45,
+        "usedGiB": 13.5
+      },
+      {
+        "at": "2026-02-11T03:30:00Z",
+        "utilizationPct": 45,
+        "usedGiB": 13.5
+      },
+      {
+        "at": "2026-02-11T04:00:00Z",
+        "utilizationPct": 44,
+        "usedGiB": 13.2
+      },
+      {
+        "at": "2026-02-11T04:30:00Z",
+        "utilizationPct": 44,
+        "usedGiB": 13.2
+      },
+      {
+        "at": "2026-02-11T05:00:00Z",
+        "utilizationPct": 44,
+        "usedGiB": 13.2
+      },
+      {
+        "at": "2026-02-11T05:30:00Z",
+        "utilizationPct": 45,
+        "usedGiB": 13.5
+      },
+      {
+        "at": "2026-02-11T06:00:00Z",
+        "utilizationPct": 45,
+        "usedGiB": 13.5
+      },
+      {
+        "at": "2026-02-11T06:30:00Z",
+        "utilizationPct": 46,
+        "usedGiB": 13.8
+      },
+      {
+        "at": "2026-02-11T07:00:00Z",
+        "utilizationPct": 47,
+        "usedGiB": 14.1
+      },
+      {
+        "at": "2026-02-11T07:30:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      },
+      {
+        "at": "2026-02-11T08:00:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-11T08:30:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-11T09:00:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-11T09:30:00Z",
+        "utilizationPct": 50,
+        "usedGiB": 15.0
+      },
+      {
+        "at": "2026-02-11T10:00:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-11T10:30:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-11T11:00:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-11T11:30:00Z",
+        "utilizationPct": 49,
+        "usedGiB": 14.7
+      },
+      {
+        "at": "2026-02-11T12:00:00Z",
+        "utilizationPct": 48,
+        "usedGiB": 14.4
+      }
+    ]
+  }
+]

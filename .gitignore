@@ -1,0 +1,19 @@
+# Dependencies and generated files
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+*.local
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store

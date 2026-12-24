@@ -1,0 +1,31 @@
+// Public API of the client data module (ClientModule).
+import { readConfig as read } from './bootstrap/config.ts';
+import { useFleetHistory as useFleet } from './hooks/useFleetHistory.ts';
+import { useInitialPageData as usePageData } from './hooks/useInitialPageData.ts';
+import { useSelectedFilter as useFilter } from './hooks/useSelectedFilter.ts';
+import { useStatistics as useStats } from './hooks/useStatistics.ts';
+import { useVolumeList as useList } from './hooks/useVolumeList.ts';
+import { useVolume as useDetails } from './hooks/useVolume.ts';
+import { useVolumeHistory as useHistorySeries } from './hooks/useVolumeHistory.ts';
+import { useSelectedVolumeId as useSelectedId } from './hooks/useSelectedVolumeId.ts';
+import { useVolumeReviewActions as useActions } from './hooks/useVolumeReviewActions.ts';
+import { useVolumeDraft as useDraft } from './hooks/useVolumeDraft.ts';
+import { useReviewSubmission as useSubmission } from './hooks/useReviewSubmission.ts';
+import { useReviewSaveStatus as useSaveStatus } from './hooks/useReviewSaveStatus.ts';
+import { createAppStore as createStore } from './store/store.ts';
+import type { ClientModule } from '../contracts/client.ts';
+
+export const readConfig: ClientModule['readConfig'] = read;
+export const createAppStore: ClientModule['createAppStore'] = createStore;
+export const useInitialPageData: ClientModule['useInitialPageData'] = usePageData;
+export const useVolumeList: ClientModule['useVolumeList'] = useList;
+export const useStatistics: ClientModule['useStatistics'] = useStats;
+export const useFleetHistory: ClientModule['useFleetHistory'] = useFleet;
+export const useVolume: ClientModule['useVolume'] = useDetails;
+export const useVolumeHistory: ClientModule['useVolumeHistory'] = useHistorySeries;
+export const useSelectedFilter: ClientModule['useSelectedFilter'] = useFilter;
+export const useSelectedVolumeId: ClientModule['useSelectedVolumeId'] = useSelectedId;
+export const useVolumeReviewActions: ClientModule['useVolumeReviewActions'] = useActions;
+export const useVolumeDraft: ClientModule['useVolumeDraft'] = useDraft;
+export const useReviewSubmission: ClientModule['useReviewSubmission'] = useSubmission;
+export const useReviewSaveStatus: ClientModule['useReviewSaveStatus'] = useSaveStatus;

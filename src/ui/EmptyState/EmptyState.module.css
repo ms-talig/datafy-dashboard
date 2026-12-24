@@ -1,0 +1,8 @@
+.state {
+  margin: 0;
+  padding: var(--space-6) var(--space-4);
+  color: var(--color-text-table);
+  font-size: var(--font-size-body);
+  text-align: center;
+  overflow-wrap: anywhere;
+}

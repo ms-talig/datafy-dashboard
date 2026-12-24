@@ -1,0 +1,30 @@
+.unit {
+  color: var(--color-text-muted);
+}
+
+.link {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-link);
+  font: inherit;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.secondary {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-regular);
+}
+
+.withIcon {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.reviewed {
+  color: var(--color-success-text);
+}

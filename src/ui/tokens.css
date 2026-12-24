@@ -1,0 +1,96 @@
+/*
+ * Design tokens (D3-16), from the design specification. The only file with
+ * raw color values. features styles against these names: add names freely,
+ * but do not rename or remove any.
+ */
+:root {
+  /* Surfaces and text */
+  --color-bg-frame: #f6f8fe;
+  --color-surface: #ffffff;
+  --color-text: #071031;
+  --color-text-table: #181d1f;
+  --color-text-secondary: #5c6380;
+  --color-text-muted: #949eac;
+
+  /* Borders */
+  --color-border-shell: #dce5f3;
+  --color-border-card: #d3dcfd;
+  --color-border-row: #f1f2f4;
+  --color-border-control: #dbdde4;
+
+  /* Actions */
+  --color-primary: #2151f5;
+  --color-primary-hover: #4d74f7;
+  --color-on-primary: #ffffff;
+  --color-link: #2151f5;
+  --color-focus-ring: #2151f5;
+  --color-overlay: rgba(7, 16, 49, 0.38);
+
+  /* Chips and badges */
+  --color-chip-accent-text: #1a41c4;
+  --color-chip-accent-bg: #e6edfd;
+  --color-chip-neutral-text: #5c6380;
+  --color-chip-neutral-bg: #eef1f8;
+  --color-success-text: #0f7a47;
+  --color-success-bg: #eafaf1;
+  --color-warning-text: #8a5a00;
+  --color-warning-bg: #fff1bd;
+  --color-neutral-text: #5c6380;
+  --color-neutral-bg: #eef1f8;
+
+  /* Feedback */
+  --color-danger-text: #b42318;
+  --color-danger-bg: #fdecea;
+  --color-skeleton: #eef1f8;
+
+  /* Selected state */
+  --color-selected-bg: #0d2062;
+  --color-selected-text: #ffffff;
+
+  /* Charts */
+  --color-chart-primary: #2151f5;
+  --color-chart-secondary: #0d2062;
+  --color-chart-grid: #f1f2f4;
+  --color-chart-axis: #5c6380;
+
+  /* Typography */
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-size-caption: 12px;
+  --font-size-small: 13px;
+  --font-size-body: 14px;
+  --font-size-title: 18px;
+  --font-size-drawer-title: 22px;
+  --font-size-stat: 24px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* Spacing (multiples of 4 px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Shape */
+  --radius-card: 12px;
+  --radius-control: 8px;
+  --radius-badge: 6px;
+  --shadow-card: 0 4px 26px rgba(0, 0, 0, 0.09);
+
+  /* Layout */
+  --sidebar-width: 220px;
+  --topbar-height: 60px;
+  --content-padding: 24px;
+  --drawer-width: 428px;
+  --row-min-height: 58px;
+  --control-height: 40px;
+  --action-height: 44px;
+
+  /* Stacking */
+  --z-overlay: 100;
+  --z-popover: 200;
+}
